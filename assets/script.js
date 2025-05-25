@@ -19,3 +19,9 @@ document.getElementById("newQuestion").addEventListener("click", function () {
     group.appendChild(newDiv); // new child at the botton of the group
     questionIndex++;
 });
+
+// show survey and hide button
+document.getElementById("showFormbtn").addEventListener("click", function () {
+    document.getElementById("survey").classList.remove("hidden");
+    document.getElementById("showFormbtn").classList.add("hidden");
+});

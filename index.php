@@ -1,3 +1,7 @@
+<?php
+require 'predis/autoload.php';
+?>
+
 
 <!-- index.php -->
 <!DOCTYPE html>
