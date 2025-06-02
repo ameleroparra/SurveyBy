@@ -5,9 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/haproxy/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web1/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/web2/Dockerfile" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/assets/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/index.php" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,6 +23,7 @@
       <list>
         <option value="JavaScript File" />
         <option value="CSS File" />
+        <option value="Dockerfile" />
       </list>
     </option>
   </component>
@@ -100,7 +102,8 @@
       <workItem from="1748024545527" duration="6366000" />
       <workItem from="1748082728321" duration="7256000" />
       <workItem from="1748173477554" duration="3083000" />
-      <workItem from="1748184047303" duration="2651000" />
+      <workItem from="1748184047303" duration="3450000" />
+      <workItem from="1748877393553" duration="922000" />
     </task>
     <servers />
   </component>
