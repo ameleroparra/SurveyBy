@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="directory creations" />
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="directory creations">
+      <change afterPath="$PROJECT_DIR$/haproxy/haproxy.cfg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/haproxy/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/haproxy/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/redis-debian/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/redis-debian/Dockerfile" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -98,7 +103,7 @@
       <workItem from="1748082728321" duration="7256000" />
       <workItem from="1748173477554" duration="3083000" />
       <workItem from="1748184047303" duration="3450000" />
-      <workItem from="1748877393553" duration="1447000" />
+      <workItem from="1748877393553" duration="2730000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
