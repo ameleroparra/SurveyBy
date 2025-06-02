@@ -4,11 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="directory creations">
-      <change afterPath="$PROJECT_DIR$/haproxy/haproxy.cfg" afterDir="false" />
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="haproxy setup (not tested)">
+      <change afterPath="$PROJECT_DIR$/pages/index.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/haproxy/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/haproxy/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/index.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/redis-debian/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/redis-debian/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/web1/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/web1/Dockerfile" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -77,6 +79,7 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\amele\PhpstormProjects\cloud_computing_2025\pages" />
       <recent name="C:\Users\amele\PhpstormProjects\cloud_computing_2025" />
     </key>
   </component>
@@ -87,6 +90,9 @@
         <option value="bundled-php-predefined-a98d8de5180a-c5828cf854d9-com.jetbrains.php.sharedIndexes-PS-251.25410.148" />
       </set>
     </attachedChunks>
+  </component>
+  <component name="StructureViewState">
+    <option name="selectedTab" value="PHP" />
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -103,7 +109,7 @@
       <workItem from="1748082728321" duration="7256000" />
       <workItem from="1748173477554" duration="3083000" />
       <workItem from="1748184047303" duration="3450000" />
-      <workItem from="1748877393553" duration="2730000" />
+      <workItem from="1748877393553" duration="6291000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -129,7 +135,15 @@
       <option name="project" value="LOCAL" />
       <updated>1748878817292</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="haproxy setup (not tested)">
+      <option name="closed" value="true" />
+      <created>1748880383135</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1748880383135</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -150,7 +164,8 @@
     <MESSAGE value="haproxy dockerfile placeholder" />
     <MESSAGE value="Webservers dockerfile placeholder" />
     <MESSAGE value="directory creations" />
-    <option name="LAST_COMMIT_MESSAGE" value="directory creations" />
+    <MESSAGE value="haproxy setup (not tested)" />
+    <option name="LAST_COMMIT_MESSAGE" value="haproxy setup (not tested)" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>
