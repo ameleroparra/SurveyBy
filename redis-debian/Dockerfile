@@ -10,5 +10,5 @@ RUN apt-get update && \
 #Redis default port
 EXPOSE 6379
 
-#Redis server
+#Redis server on container start
 CMD ["redis-server", "--bind", "0.0.0.0"]
