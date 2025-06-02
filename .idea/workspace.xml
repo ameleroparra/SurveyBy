@@ -4,13 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="haproxy setup (not tested)">
-      <change afterPath="$PROJECT_DIR$/pages/index.php" afterDir="false" />
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="quick fix and comments">
+      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/haproxy/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/haproxy/Dockerfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/index.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/redis-debian/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/redis-debian/Dockerfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/web1/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/web1/Dockerfile" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -109,7 +105,7 @@
       <workItem from="1748082728321" duration="7256000" />
       <workItem from="1748173477554" duration="3083000" />
       <workItem from="1748184047303" duration="3450000" />
-      <workItem from="1748877393553" duration="6291000" />
+      <workItem from="1748877393553" duration="7271000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -143,7 +139,31 @@
       <option name="project" value="LOCAL" />
       <updated>1748880383135</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="moving index.php to pages and creating header in root">
+      <option name="closed" value="true" />
+      <created>1748884253720</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1748884253720</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Dockerfiles for web1 and web2">
+      <option name="closed" value="true" />
+      <created>1748884274899</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1748884274899</updated>
+    </task>
+    <task id="LOCAL-00007" summary="quick fix and comments">
+      <option name="closed" value="true" />
+      <created>1748884330814</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1748884330814</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -165,7 +185,10 @@
     <MESSAGE value="Webservers dockerfile placeholder" />
     <MESSAGE value="directory creations" />
     <MESSAGE value="haproxy setup (not tested)" />
-    <option name="LAST_COMMIT_MESSAGE" value="haproxy setup (not tested)" />
+    <MESSAGE value="moving index.php to pages and creating header in root" />
+    <MESSAGE value="Dockerfiles for web1 and web2" />
+    <MESSAGE value="quick fix and comments" />
+    <option name="LAST_COMMIT_MESSAGE" value="quick fix and comments" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>

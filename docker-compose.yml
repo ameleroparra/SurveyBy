@@ -1,0 +1,36 @@
+version: "3.8"
+
+services:
+  haproxy:
+    build: ./haproxy
+    ports:
+      - "80:80"
+    depends_on:
+      - web1
+      - web2
+    networks:
+      - public
+
+  web1:
+    build: ./web1
+    networks:
+      - public
+      - private
+
+  web2:
+    build: ./web2
+    networks:
+      - public
+      - private
+
+  redis:
+    build: ./redis-debian
+    ports:
+      - "127.0.0.1:6379:6379"
+    networks:
+      - private
+
+networks:
+  public:
+  private:
+    internal: true
