@@ -1,4 +1,6 @@
 FROM debian:bookworm
+LABEL author="Antonio Melero Parra"
+LABEL description="Using redis as a Database"
 
 RUN apt-get update && \
     apt-get install -y redis-server && \

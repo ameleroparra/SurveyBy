@@ -4,12 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/haproxy/Dockerfile" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web1/Dockerfile" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web2/Dockerfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="directory creations" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -103,8 +98,33 @@
       <workItem from="1748082728321" duration="7256000" />
       <workItem from="1748173477554" duration="3083000" />
       <workItem from="1748184047303" duration="3450000" />
-      <workItem from="1748877393553" duration="922000" />
+      <workItem from="1748877393553" duration="1447000" />
     </task>
+    <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
+      <option name="closed" value="true" />
+      <created>1748878747784</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1748878747784</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Webservers dockerfile placeholder">
+      <option name="closed" value="true" />
+      <created>1748878780414</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1748878780414</updated>
+    </task>
+    <task id="LOCAL-00003" summary="directory creations">
+      <option name="closed" value="true" />
+      <created>1748878817292</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1748878817292</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -120,6 +140,12 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="haproxy dockerfile placeholder" />
+    <MESSAGE value="Webservers dockerfile placeholder" />
+    <MESSAGE value="directory creations" />
+    <option name="LAST_COMMIT_MESSAGE" value="directory creations" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>
