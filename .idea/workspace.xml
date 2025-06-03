@@ -6,9 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="quick fix and comments">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/haproxy/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/haproxy/Dockerfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/haproxy/haproxy.cfg" beforeDir="false" afterPath="$PROJECT_DIR$/haproxy/haproxy.cfg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/web1/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/web1/Dockerfile" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/web2/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/web2/Dockerfile" afterDir="false" />
     </list>
@@ -42,12 +39,12 @@
     }
   }
 }</component>
-  <component name="GitLabMergeRequestsSettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "first": "https://gitlab.hof-university.de/antoniomelero/cloud_computing_2025.git",
-    "second": "332949d6-d2b4-4be4-b35b-7ca3d139bd0b"
+  <component name="GitLabMergeRequestsSettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;first&quot;: &quot;https://gitlab.hof-university.de/antoniomelero/cloud_computing_2025.git&quot;,
+    &quot;second&quot;: &quot;332949d6-d2b4-4be4-b35b-7ca3d139bd0b&quot;
   }
-}]]></component>
+}</component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP" />
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
