@@ -1,5 +1,3 @@
-version: "3.8"
-
 services:
   haproxy:
     build: ./haproxy
@@ -12,13 +10,17 @@ services:
       - public
 
   web1:
-    build: ./web1
+    build:
+      context: .
+      dockerfile: web1/Dockerfile
     networks:
       - public
       - private
 
   web2:
-    build: ./web2
+    build:
+      context: .
+      dockerfile: web2/Dockerfile
     networks:
       - public
       - private
