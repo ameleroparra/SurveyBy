@@ -11,4 +11,4 @@ RUN apt-get update && \
 EXPOSE 6379
 
 #Redis server on container start
-CMD ["redis-server", "--bind", "0.0.0.0"]
+CMD ["redis-server", "--bind", "0.0.0.0", "--protected-mode", "no"]

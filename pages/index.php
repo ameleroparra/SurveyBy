@@ -1,7 +1,4 @@
 
-
-
-
 <!-- index.php -->
 <!DOCTYPE html>
 <html>
@@ -17,24 +14,19 @@
         <button id="showFormbtn">Create Survey</button>
 
         <div id="survey" class="hidden">
-            <form method="POST">
+            <form method="POST" action="save_survey.php">
                 <p>A survey by: <input type="text" name="creator" placeholder="your name" required></p>
 
                 <div id="questionsGroup">
                     <div class="questionBlock">
                         <label>Question 1</label><br>
                         <input type="text" name="questions[0][text]" placeholder="Enter your question" required><br>
-                        <input type="radio" name="questions[0][answer]" value="yes" required>yes
-                        <input type="radio" name="questions[0][answer]" value="no" required>no<br><br>
                     </div>
                 </div>
 
                 <button type="button" id="newQuestion">New question</button>
                 <button type="submit" id="submit">Save survey</button>
             </form>
-
-
-
         </div>
     </div>
     <script src="../assets/script.js"></script>

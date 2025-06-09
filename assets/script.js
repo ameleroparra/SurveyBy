@@ -12,8 +12,6 @@ document.getElementById("newQuestion").addEventListener("click", function () {
     newDiv.innerHTML = `
         <label>Question ${questionIndex + 1}</label><br>
         <input type="text" name="questions[${questionIndex}][text]" placeholder="Enter your question" required><br>
-        <input type="radio" name="questions[${questionIndex}][answer]" value="yes" required>yes
-        <input type="radio" name="questions[${questionIndex}][answer]" value="no" required>no<br><br>
     `;
 
     group.appendChild(newDiv); // new child at the botton of the group
