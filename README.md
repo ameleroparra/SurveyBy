@@ -4,9 +4,10 @@
 
 ## Getting started
 
-hola! docker compose up --build -d
+Run Docker desktop
 docker compose build --no-cache
 docker compose up -d
+docker compose down
 
 ## Add your files
 

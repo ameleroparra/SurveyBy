@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="survey being saved in redis. Structural changes" />
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="fix some comments">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/save_survey.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/save_survey.php" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -35,12 +39,12 @@
     }
   }
 }</component>
-  <component name="GitLabMergeRequestsSettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "first": "https://gitlab.hof-university.de/antoniomelero/cloud_computing_2025.git",
-    "second": "9f3914af-24df-4999-9ff8-14dd101f1789"
+  <component name="GitLabMergeRequestsSettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;first&quot;: &quot;https://gitlab.hof-university.de/antoniomelero/cloud_computing_2025.git&quot;,
+    &quot;second&quot;: &quot;9f3914af-24df-4999-9ff8-14dd101f1789&quot;
   }
-}]]></component>
+}</component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP" />
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
@@ -105,6 +109,8 @@
       <workItem from="1748877393553" duration="7271000" />
       <workItem from="1748933783741" duration="3606000" />
       <workItem from="1749478692740" duration="11454000" />
+      <workItem from="1749578641557" duration="3057000" />
+      <workItem from="1749581730241" duration="1838000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -170,7 +176,15 @@
       <option name="project" value="LOCAL" />
       <updated>1749490283338</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="fix some comments">
+      <option name="closed" value="true" />
+      <created>1749578729846</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1749578729846</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -196,7 +210,8 @@
     <MESSAGE value="Dockerfiles for web1 and web2" />
     <MESSAGE value="quick fix and comments" />
     <MESSAGE value="survey being saved in redis. Structural changes" />
-    <option name="LAST_COMMIT_MESSAGE" value="survey being saved in redis. Structural changes" />
+    <MESSAGE value="fix some comments" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix some comments" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>
