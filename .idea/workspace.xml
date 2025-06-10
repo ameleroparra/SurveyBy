@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="fix some comments">
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Readme commands">
+      <change afterPath="$PROJECT_DIR$/pages/survey.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pages/save_survey.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/save_survey.php" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -110,7 +110,7 @@
       <workItem from="1748933783741" duration="3606000" />
       <workItem from="1749478692740" duration="11454000" />
       <workItem from="1749578641557" duration="3057000" />
-      <workItem from="1749581730241" duration="1838000" />
+      <workItem from="1749581730241" duration="3419000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -184,7 +184,15 @@
       <option name="project" value="LOCAL" />
       <updated>1749578729846</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Readme commands">
+      <option name="closed" value="true" />
+      <created>1749584351678</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1749584351678</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -211,7 +219,8 @@
     <MESSAGE value="quick fix and comments" />
     <MESSAGE value="survey being saved in redis. Structural changes" />
     <MESSAGE value="fix some comments" />
-    <option name="LAST_COMMIT_MESSAGE" value="fix some comments" />
+    <MESSAGE value="Readme commands" />
+    <option name="LAST_COMMIT_MESSAGE" value="Readme commands" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>

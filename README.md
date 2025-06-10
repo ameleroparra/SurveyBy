@@ -4,11 +4,14 @@
 
 ## Getting started
 
-Run Docker desktop
+## Run Docker desktop
 docker compose build --no-cache
 docker compose up -d
 docker compose down
 
+## check redis
+docker exec -it cloud_computing_2025-redis-1 redis-cli
+KEYS *
 ## Add your files
 
 - [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
