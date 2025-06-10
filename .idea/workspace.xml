@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="quick fix and comments">
-      <change afterPath="$PROJECT_DIR$/pages/save_survey.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/assets/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/index.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/redis-debian/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/redis-debian/Dockerfile" afterDir="false" />
-    </list>
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="survey being saved in redis. Structural changes" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -111,7 +104,7 @@
       <workItem from="1748184047303" duration="3450000" />
       <workItem from="1748877393553" duration="7271000" />
       <workItem from="1748933783741" duration="3606000" />
-      <workItem from="1749478692740" duration="10409000" />
+      <workItem from="1749478692740" duration="11454000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -169,7 +162,15 @@
       <option name="project" value="LOCAL" />
       <updated>1748884330814</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="survey being saved in redis. Structural changes">
+      <option name="closed" value="true" />
+      <created>1749490283338</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1749490283338</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -194,7 +195,8 @@
     <MESSAGE value="moving index.php to pages and creating header in root" />
     <MESSAGE value="Dockerfiles for web1 and web2" />
     <MESSAGE value="quick fix and comments" />
-    <option name="LAST_COMMIT_MESSAGE" value="quick fix and comments" />
+    <MESSAGE value="survey being saved in redis. Structural changes" />
+    <option name="LAST_COMMIT_MESSAGE" value="survey being saved in redis. Structural changes" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>
