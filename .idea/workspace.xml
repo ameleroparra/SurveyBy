@@ -7,7 +7,7 @@
     <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Readme commands">
       <change afterPath="$PROJECT_DIR$/pages/survey.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/save_survey.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/save_survey.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
