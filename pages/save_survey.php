@@ -21,6 +21,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     echo "<p>Survey saved with ID: $surveyId</p>";
     echo "<p><a href='index.php'>Back to home</a></p>";
+    echo "<p>Scan this QR code to take the survey:</p>";
+    echo "<img src='generate_qr.php?survey_id=" . urlencode($surveyId) . "' alt='QR Code'>";
 } else {
     echo "Invalid request.";
 }

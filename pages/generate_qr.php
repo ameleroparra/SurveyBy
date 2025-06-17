@@ -2,10 +2,10 @@
 
 require 'vendor/autoload.php';
 
-use Endroid\QrCode\BUilder\Builder;
+use Endroid\QrCode\Builder\Builder;
 use Endroid\QrCode\Writer\PngWriter;
 
-// Get the survey ID from the query parameter
+// Get survey ID
 $surveyId = $_GET['survey_id'];
 $url = "http://localhost/display_survey.php?survey_id=" . urlencode($surveyId);
 
