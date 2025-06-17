@@ -10,6 +10,14 @@ $surveyDataJson = $redis->get($surveyId);
 $surveyData = json_decode($surveyDataJson, true);
 $creator = $surveyData['creator'];
 $questions = $surveyData['questions'];
+
+// Handle form
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $answers = $_POST['answers'];
+    // Save answers to Redis
+    $redis->set("survey_answers_$surveyId", json_encode($answers));
+    exit();
+}
 ?>
 
 <!DOCTYPE html>
