@@ -1,20 +1,12 @@
 <?php
-
 require 'vendor/autoload.php';
 
-use Endroid\QrCode\Builder\Builder;
+use Endroid\QrCode\QrCode;
 use Endroid\QrCode\Writer\PngWriter;
 
-// Get survey ID
-$surveyId = $_GET['survey_id'];
-$url = "http://localhost/display_survey.php?survey_id=" . urlencode($surveyId);
+$qrCode = new QrCode('https://example.com');
+$writer = new PngWriter();
+$result = $writer->write($qrCode);
 
-
-$result = Builder::create()
-    ->writer(new PngWriter())
-    ->data($url)
-    ->build();
-
-// Set the content type header and output the QR code image
-header('Content-Type: ' . $result->getMimeType());
+header('Content-Type: image/png');
 echo $result->getString();

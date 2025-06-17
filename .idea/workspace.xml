@@ -4,11 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="survey Answer get saved in Redis">
-      <change beforePath="$PROJECT_DIR$/.idea/php.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/php.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="adjustments QR Code">
       <change beforePath="$PROJECT_DIR$/pages/generate_qr.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/generate_qr.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/save_survey.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/save_survey.php" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -120,7 +117,7 @@
       <workItem from="1749478692740" duration="11454000" />
       <workItem from="1749578641557" duration="3057000" />
       <workItem from="1749581730241" duration="3419000" />
-      <workItem from="1750178969457" duration="8724000" />
+      <workItem from="1750178969457" duration="9043000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -226,7 +223,15 @@
       <option name="project" value="LOCAL" />
       <updated>1750192134728</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="adjustments QR Code">
+      <option name="closed" value="true" />
+      <created>1750194849731</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1750194849731</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -257,7 +262,8 @@
     <MESSAGE value="Page to vote" />
     <MESSAGE value="failed try to generate QR" />
     <MESSAGE value="survey Answer get saved in Redis" />
-    <option name="LAST_COMMIT_MESSAGE" value="survey Answer get saved in Redis" />
+    <MESSAGE value="adjustments QR Code" />
+    <option name="LAST_COMMIT_MESSAGE" value="adjustments QR Code" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>
