@@ -15,7 +15,7 @@ $questions = $surveyData['questions'];
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $answers = $_POST['answers'];
     // Save answers to Redis
-    $redis->set("survey_answers_$surveyId", json_encode($answers));
+    $redis->rpush("answers_$surveyId", json_encode($answers));
     exit();
 }
 ?>

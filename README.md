@@ -14,6 +14,7 @@ docker compose down
 docker exec -it cloud_computing_2025-redis-1 redis-cli
 KEYS *
 get here-survey-id
+lrange here-survey-id 0 -1
 ```
 
 ## Add your files

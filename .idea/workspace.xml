@@ -4,10 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="cleaning README commands">
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="QR working">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/web1/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/web1/Dockerfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/web2/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/web2/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/display_survey.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/display_survey.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/generate_qr.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/generate_qr.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/save_survey.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/save_survey.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/survey.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/votes.php" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -122,6 +125,10 @@
       <workItem from="1750178969457" duration="9043000" />
       <workItem from="1750922859069" duration="90000" />
       <workItem from="1750923454675" duration="2502000" />
+      <workItem from="1750944176026" duration="1235000" />
+      <workItem from="1750946722185" duration="60000" />
+      <workItem from="1750946850947" duration="5100000" />
+      <workItem from="1751038317750" duration="2267000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -235,7 +242,15 @@
       <option name="project" value="LOCAL" />
       <updated>1750194849731</updated>
     </task>
-    <option name="localTasksCounter" value="15" />
+    <task id="LOCAL-00015" summary="QR working">
+      <option name="closed" value="true" />
+      <created>1750944036847</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1750944036847</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -267,7 +282,8 @@
     <MESSAGE value="failed try to generate QR" />
     <MESSAGE value="survey Answer get saved in Redis" />
     <MESSAGE value="adjustments QR Code" />
-    <option name="LAST_COMMIT_MESSAGE" value="adjustments QR Code" />
+    <MESSAGE value="QR working" />
+    <option name="LAST_COMMIT_MESSAGE" value="QR working" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>
