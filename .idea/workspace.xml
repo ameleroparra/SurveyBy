@@ -4,11 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Answers are now saved in a list">
-      <change afterPath="$PROJECT_DIR$/pages/display_results.php" afterDir="false" />
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Redirect and button to results">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/display_survey.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/display_survey.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/save_survey.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/save_survey.php" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -126,7 +123,7 @@
       <workItem from="1750944176026" duration="1235000" />
       <workItem from="1750946722185" duration="60000" />
       <workItem from="1750946850947" duration="5100000" />
-      <workItem from="1751038317750" duration="4835000" />
+      <workItem from="1751038317750" duration="6834000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -256,7 +253,23 @@
       <option name="project" value="LOCAL" />
       <updated>1751040750259</updated>
     </task>
-    <option name="localTasksCounter" value="17" />
+    <task id="LOCAL-00017" summary="New page to display Results">
+      <option name="closed" value="true" />
+      <created>1751043555997</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1751043555997</updated>
+    </task>
+    <task id="LOCAL-00018" summary="Redirect and button to results">
+      <option name="closed" value="true" />
+      <created>1751043570558</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1751043570558</updated>
+    </task>
+    <option name="localTasksCounter" value="19" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -290,7 +303,9 @@
     <MESSAGE value="adjustments QR Code" />
     <MESSAGE value="QR working" />
     <MESSAGE value="Answers are now saved in a list" />
-    <option name="LAST_COMMIT_MESSAGE" value="Answers are now saved in a list" />
+    <MESSAGE value="New page to display Results" />
+    <MESSAGE value="Redirect and button to results" />
+    <option name="LAST_COMMIT_MESSAGE" value="Redirect and button to results" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>
