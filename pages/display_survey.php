@@ -16,6 +16,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $answers = $_POST['answers'];
     // Save answers to Redis
     $redis->rpush("answers_$surveyId", json_encode($answers));
+    // Redirect to results page
+    header("Location: display_results.php?survey_id=$surveyId");
     exit();
 }
 ?>
