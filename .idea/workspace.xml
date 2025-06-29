@@ -4,14 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="clean dockerfiles">
-      <change afterPath="$PROJECT_DIR$/build.sh" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/namespace.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/rollout.sh" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web.yaml" afterDir="false" />
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="green pod from Teacher videos tutorial">
+      <change afterPath="$PROJECT_DIR$/db.yaml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.sh" beforeDir="false" afterPath="$PROJECT_DIR$/build.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/web.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/web.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -132,7 +130,7 @@
       <workItem from="1750946850947" duration="5100000" />
       <workItem from="1751038317750" duration="7476000" />
       <workItem from="1751107883884" duration="898000" />
-      <workItem from="1751192853991" duration="13443000" />
+      <workItem from="1751192853991" duration="17715000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -294,7 +292,15 @@
       <option name="project" value="LOCAL" />
       <updated>1751215658256</updated>
     </task>
-    <option name="localTasksCounter" value="21" />
+    <task id="LOCAL-00021" summary="green pod from Teacher videos tutorial">
+      <option name="closed" value="true" />
+      <created>1751217944535</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1751217944535</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -332,7 +338,8 @@
     <MESSAGE value="Redirect and button to results" />
     <MESSAGE value="Preparing for Kubernetes" />
     <MESSAGE value="clean dockerfiles" />
-    <option name="LAST_COMMIT_MESSAGE" value="clean dockerfiles" />
+    <MESSAGE value="green pod from Teacher videos tutorial" />
+    <option name="LAST_COMMIT_MESSAGE" value="green pod from Teacher videos tutorial" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>
