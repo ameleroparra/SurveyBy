@@ -11,16 +11,16 @@ services:
 
   web1:
     build:
-      context: .
-      dockerfile: web1/Dockerfile
+        context: .
+        dockerfile: web/Dockerfile
     networks:
       - public
       - private
 
   web2:
     build:
-      context: .
-      dockerfile: web2/Dockerfile
+        context: .
+        dockerfile: web/Dockerfile
     networks:
       - public
       - private
