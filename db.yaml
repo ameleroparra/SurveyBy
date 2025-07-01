@@ -7,15 +7,42 @@ spec:
   selector:
     matchLabels:
       app: db
-    replicas: 1
-    template:
-      metadata:
-        labels:
-          app:db
+  serviceName: db
+  replicas: 1
+  template:
+    metadata:
+      labels:
+        app: db
+    spec:
+      containers:
+        - name: db
+          image: test-db:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 6379
+          volumeMounts:
+            - name: db-data
+              mountPath: /var/lib/redis
+  volumeClaimTemplates:
+    - metadata:
+        name: db-data
       spec:
-        containers:
-          - name: db
-            image: test-db:latest
-            imagePullPolicy: Never
-            ports:
-              - containerPort: 6379
+        accessModes:
+        - "ReadWriteOnce"
+        storageClassName: standard
+        resources:
+          requests:
+            storage: 1Gi
+--- # teacher writes service at the top, but i write it at the bottom for consistency
+apiVersion: v1
+kind: Service
+metadata:
+  name: db
+  namespace: test
+spec:
+    selector:
+        app: db
+    ports:
+    - name: redis
+      port: 6379
+      targetPort: 6379
