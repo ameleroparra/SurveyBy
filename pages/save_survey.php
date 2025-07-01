@@ -1,6 +1,6 @@
 <?php
 $redis = new Redis();
-$redis->connect('redis', 6379);
+$redis->connect('redis', 6379); //db or redis?
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $creator = isset($_POST['creator']) ? $_POST['creator'] : 'anonymous';

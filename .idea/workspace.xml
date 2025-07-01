@@ -4,12 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Create db image minikube">
-      <change afterPath="$PROJECT_DIR$/ingress.yaml" afterDir="false" />
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="All videos finished, all files for kubernetes">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/config.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/config.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/db.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/rollout.sh" beforeDir="false" afterPath="$PROJECT_DIR$/rollout.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/index.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/save_survey.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/save_survey.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/web.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/web.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -133,7 +131,7 @@
       <workItem from="1751038317750" duration="7476000" />
       <workItem from="1751107883884" duration="898000" />
       <workItem from="1751192853991" duration="17854000" />
-      <workItem from="1751394343307" duration="7791000" />
+      <workItem from="1751394343307" duration="9581000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -311,7 +309,15 @@
       <option name="project" value="LOCAL" />
       <updated>1751222798071</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL-00023" summary="All videos finished, all files for kubernetes">
+      <option name="closed" value="true" />
+      <created>1751404415543</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1751404415543</updated>
+    </task>
+    <option name="localTasksCounter" value="24" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -351,7 +357,8 @@
     <MESSAGE value="clean dockerfiles" />
     <MESSAGE value="green pod from Teacher videos tutorial" />
     <MESSAGE value="Create db image minikube" />
-    <option name="LAST_COMMIT_MESSAGE" value="Create db image minikube" />
+    <MESSAGE value="All videos finished, all files for kubernetes" />
+    <option name="LAST_COMMIT_MESSAGE" value="All videos finished, all files for kubernetes" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>
