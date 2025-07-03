@@ -15,4 +15,4 @@ metadata:
   namespace: test
 type: Opaque
 stringData:
-  # i write this as an example, but i have nothing to put under secret
+  # create user and password

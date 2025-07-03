@@ -4,10 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="green pod from Teacher videos tutorial">
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Add secret">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/config.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/config.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/generate_qr.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/generate_qr.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/save_survey.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/save_survey.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/composer/installed.php" beforeDir="false" afterPath="$PROJECT_DIR$/vendor/composer/installed.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/web.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/web.yaml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/web/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/web/Dockerfile" afterDir="false" />
     </list>
@@ -135,7 +138,7 @@
       <workItem from="1751394343307" duration="9581000" />
       <workItem from="1751492690184" duration="1191000" />
       <workItem from="1751522373896" duration="523000" />
-      <workItem from="1751522919264" duration="2175000" />
+      <workItem from="1751522919264" duration="14218000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -321,7 +324,15 @@
       <option name="project" value="LOCAL" />
       <updated>1751404415543</updated>
     </task>
-    <option name="localTasksCounter" value="24" />
+    <task id="LOCAL-00024" summary="Add secret">
+      <option name="closed" value="true" />
+      <created>1751525448237</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1751525448237</updated>
+    </task>
+    <option name="localTasksCounter" value="25" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -362,7 +373,8 @@
     <MESSAGE value="green pod from Teacher videos tutorial" />
     <MESSAGE value="Create db image minikube" />
     <MESSAGE value="All videos finished, all files for kubernetes" />
-    <option name="LAST_COMMIT_MESSAGE" value="All videos finished, all files for kubernetes" />
+    <MESSAGE value="Add secret" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add secret" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>

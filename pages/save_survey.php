@@ -15,7 +15,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     $redis->set($surveyId, json_encode($surveyData));
 
-    echo "<p>Survey saved with ID: $surveyId</p>";
+    echo "<p>http://localhost/display_survey.php?survey_id=$surveyId</p>";
     echo "<p>Scan this QR code to take the survey:</p>";
     echo "<img src='generate_qr.php?survey_id=" . urlencode($surveyId) . "' alt='QR Code'>";
 
