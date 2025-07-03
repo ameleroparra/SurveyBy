@@ -17,6 +17,9 @@ RUN curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local
 # Install endroid/qr-code
 RUN composer require endroid/qr-code
 
-EXPOSE 80
+# Make Apache listen on port 5000
+RUN sed -i 's/80/5000/g' /etc/apache2/ports.conf /etc/apache2/sites-available/000-default.conf
+
+EXPOSE 5000
 
 CMD ["apache2ctl", "-D", "FOREGROUND"]

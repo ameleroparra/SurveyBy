@@ -1,31 +1,31 @@
 apiVersion: apps/v1
 kind: StatefulSet
 metadata:
-  name: db
+  name: redis
   namespace: test
 spec:
   selector:
     matchLabels:
-      app: db
-  serviceName: db
+      app: redis
+  serviceName: redis
   replicas: 1
   template:
     metadata:
       labels:
-        app: db
+        app: redis
     spec:
       containers:
-        - name: db
-          image: test-db:latest
+        - name: redis
+          image: test-redis:latest
           imagePullPolicy: Never
           ports:
             - containerPort: 6379
           volumeMounts:
-            - name: db-data
+            - name: redis-data
               mountPath: /var/lib/redis
   volumeClaimTemplates:
     - metadata:
-        name: db-data
+        name: redis-data
       spec:
         accessModes:
         - "ReadWriteOnce"
@@ -37,11 +37,11 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: db
+  name: redis
   namespace: test
 spec:
     selector:
-        app: db
+        app: redis
     ports:
     - name: redis
       port: 6379

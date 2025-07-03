@@ -4,11 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Username and Password for db">
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Secrets in Kubernetes">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/build.sh" beforeDir="false" afterPath="$PROJECT_DIR$/build.sh" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/config.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/config.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/redis.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/redis-debian/redis.conf" beforeDir="false" afterPath="$PROJECT_DIR$/redis-debian/redis.conf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/rollout.sh" beforeDir="false" afterPath="$PROJECT_DIR$/rollout.sh" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/web.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/web.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/web/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/web/Dockerfile" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -344,7 +348,15 @@
       <option name="project" value="LOCAL" />
       <updated>1751552489900</updated>
     </task>
-    <option name="localTasksCounter" value="27" />
+    <task id="LOCAL-00027" summary="Secrets in Kubernetes">
+      <option name="closed" value="true" />
+      <created>1751553601598</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1751553601598</updated>
+    </task>
+    <option name="localTasksCounter" value="28" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -362,7 +374,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Webservers dockerfile placeholder" />
     <MESSAGE value="directory creations" />
     <MESSAGE value="haproxy setup (not tested)" />
     <MESSAGE value="moving index.php to pages and creating header in root" />
@@ -387,7 +398,8 @@
     <MESSAGE value="Add secret" />
     <MESSAGE value="web dockerfile now independent" />
     <MESSAGE value="Username and Password for db" />
-    <option name="LAST_COMMIT_MESSAGE" value="Username and Password for db" />
+    <MESSAGE value="Secrets in Kubernetes" />
+    <option name="LAST_COMMIT_MESSAGE" value="Secrets in Kubernetes" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>

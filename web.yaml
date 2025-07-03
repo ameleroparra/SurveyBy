@@ -18,7 +18,7 @@ spec:
           imagePullPolicy: Never
           ports:
             - name: http
-              containerPort: 80 #5000 in tutorial
+              containerPort: 5000 #5000 in tutorial
           envFrom:
             - configMapRef:
                 name: app-config
@@ -50,4 +50,4 @@ spec:
   ports:
       - name: http
         port: 5000
-        targetPort: 80 # 5000 in theory said the teacher
+        targetPort: 5000 # 5000 in theory said the teacher

@@ -4,8 +4,8 @@ metadata:
   name: app-config
   namespace: test
 data:
-  DBHOST: db
-  REDIS_HOST: db
+  DBHOST: redis
+  REDIS_HOST: redis
   REDIS_PORT: "6379"
 ---
 apiVersion: v1
