@@ -22,6 +22,22 @@ spec:
           envFrom:
             - configMapRef:
                 name: app-config
+          env:
+            - name: REDIS_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: app-secret
+                  key: REDIS_PASSWORD
+            - name: REDIS_ADMIN_USERNAME
+              valueFrom:
+                secretKeyRef:
+                  name: app-secret
+                  key: REDIS_ADMIN_USERNAME
+            - name: REDIS_ADMIN_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: app-secret
+                  key: REDIS_ADMIN_PASSWORD
 ---
 apiVersion: v1
 kind: Service

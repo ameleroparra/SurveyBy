@@ -33,7 +33,7 @@ spec:
         resources:
           requests:
             storage: 1Gi
---- # teacher writes service at the top, but i write it at the bottom for consistency
+---
 apiVersion: v1
 kind: Service
 metadata:

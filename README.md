@@ -16,9 +16,6 @@ get here-survey-id
 lrange here-survey-id 0 -1
 ```
 
-i did not understand well last part video 2, i dont have passwords or secrets in my configmap.
-i dont have env: in m y deployment.
-
 kubectl get pods -n test
 kubectl port-forward pods/web-7886896bff-pjt25  5000:5000 -n test
 

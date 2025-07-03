@@ -4,14 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Add secret">
-      <change afterPath="$PROJECT_DIR$/vendor/HOLA.php" afterDir="false" />
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Username and Password for db">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/composer.lock" beforeDir="false" afterPath="$PROJECT_DIR$/composer.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vendor/autoload.php" beforeDir="false" afterPath="$PROJECT_DIR$/vendor/autoload.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vendor/composer/InstalledVersions.php" beforeDir="false" afterPath="$PROJECT_DIR$/vendor/composer/InstalledVersions.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vendor/composer/installed.php" beforeDir="false" afterPath="$PROJECT_DIR$/vendor/composer/installed.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/web/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/web/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.sh" beforeDir="false" afterPath="$PROJECT_DIR$/build.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/config.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/web.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/web.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -331,7 +328,23 @@
       <option name="project" value="LOCAL" />
       <updated>1751525448237</updated>
     </task>
-    <option name="localTasksCounter" value="25" />
+    <task id="LOCAL-00025" summary="web dockerfile now independent">
+      <option name="closed" value="true" />
+      <created>1751550207921</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1751550207921</updated>
+    </task>
+    <task id="LOCAL-00026" summary="Username and Password for db">
+      <option name="closed" value="true" />
+      <created>1751552489900</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1751552489900</updated>
+    </task>
+    <option name="localTasksCounter" value="27" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -349,7 +362,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="haproxy dockerfile placeholder" />
     <MESSAGE value="Webservers dockerfile placeholder" />
     <MESSAGE value="directory creations" />
     <MESSAGE value="haproxy setup (not tested)" />
@@ -373,7 +385,9 @@
     <MESSAGE value="Create db image minikube" />
     <MESSAGE value="All videos finished, all files for kubernetes" />
     <MESSAGE value="Add secret" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add secret" />
+    <MESSAGE value="web dockerfile now independent" />
+    <MESSAGE value="Username and Password for db" />
+    <option name="LAST_COMMIT_MESSAGE" value="Username and Password for db" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>

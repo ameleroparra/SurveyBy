@@ -15,4 +15,6 @@ metadata:
   namespace: test
 type: Opaque
 stringData:
-  # create user and password
+  REDIS_PASSWORD: commonAdminPassword
+  REDIS_ADMIN_USERNAME: admin
+  REDIS_ADMIN_PASSWORD: adminPassword
