@@ -21,4 +21,6 @@ i dont have env: in m y deployment.
 
 video 3, minute 10:33 says using official image, but we created our own, so env?
 
+kubectl port-forward pods/web-7886896bff-pjt25  5000:5000 -n test
+
 ***
