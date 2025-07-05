@@ -4,14 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="apache name solved">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/display_results.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/display_results.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/display_survey.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/display_survey.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/generate_qr.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/generate_qr.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/index.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/save_survey.php" beforeDir="false" afterPath="$PROJECT_DIR$/pages/save_survey.php" afterDir="false" />
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Ingress working">
+      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -140,7 +134,7 @@
       <workItem from="1751522919264" duration="14218000" />
       <workItem from="1751572902256" duration="8070000" />
       <workItem from="1751624511925" duration="5000" />
-      <workItem from="1751717534491" duration="15534000" />
+      <workItem from="1751717534491" duration="15899000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -382,7 +376,15 @@
       <option name="project" value="LOCAL" />
       <updated>1751733673890</updated>
     </task>
-    <option name="localTasksCounter" value="31" />
+    <task id="LOCAL-00031" summary="Ingress working">
+      <option name="closed" value="true" />
+      <created>1751740118542</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1751740118542</updated>
+    </task>
+    <option name="localTasksCounter" value="32" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -400,7 +402,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Dockerfiles for web1 and web2" />
     <MESSAGE value="quick fix and comments" />
     <MESSAGE value="survey being saved in redis. Structural changes" />
     <MESSAGE value="fix some comments" />
@@ -425,7 +426,8 @@
     <MESSAGE value="Chabge db to redis, 80 to 5000" />
     <MESSAGE value="port 5000 working" />
     <MESSAGE value="apache name solved" />
-    <option name="LAST_COMMIT_MESSAGE" value="apache name solved" />
+    <MESSAGE value="Ingress working" />
+    <option name="LAST_COMMIT_MESSAGE" value="Ingress working" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>
