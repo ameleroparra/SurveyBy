@@ -4,14 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Secrets in Kubernetes">
+    <list default="true" id="36d2e253-9d5e-4eba-80e6-3f62c6994b33" name="Changes" comment="Chabge db to redis, 80 to 5000">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build.sh" beforeDir="false" afterPath="$PROJECT_DIR$/build.sh" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/config.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/config.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/redis.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/redis-debian/redis.conf" beforeDir="false" afterPath="$PROJECT_DIR$/redis-debian/redis.conf" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/rollout.sh" beforeDir="false" afterPath="$PROJECT_DIR$/rollout.sh" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/web.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/web.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/haproxy/haproxy.cfg" beforeDir="false" afterPath="$PROJECT_DIR$/haproxy/haproxy.cfg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/web/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/web/Dockerfile" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -48,7 +44,7 @@
   <component name="GitLabMergeRequestsSettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;first&quot;: &quot;https://gitlab.hof-university.de/antoniomelero/cloud_computing_2025.git&quot;,
-    &quot;second&quot;: &quot;332949d6-d2b4-4be4-b35b-7ca3d139bd0b&quot;
+    &quot;second&quot;: &quot;9f3914af-24df-4999-9ff8-14dd101f1789&quot;
   }
 }</component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP">
@@ -139,6 +135,9 @@
       <workItem from="1751492690184" duration="1191000" />
       <workItem from="1751522373896" duration="523000" />
       <workItem from="1751522919264" duration="14218000" />
+      <workItem from="1751572902256" duration="8070000" />
+      <workItem from="1751624511925" duration="5000" />
+      <workItem from="1751717534491" duration="7864000" />
     </task>
     <task id="LOCAL-00001" summary="haproxy dockerfile placeholder">
       <option name="closed" value="true" />
@@ -356,7 +355,15 @@
       <option name="project" value="LOCAL" />
       <updated>1751553601598</updated>
     </task>
-    <option name="localTasksCounter" value="28" />
+    <task id="LOCAL-00028" summary="Chabge db to redis, 80 to 5000">
+      <option name="closed" value="true" />
+      <created>1751558476104</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1751558476104</updated>
+    </task>
+    <option name="localTasksCounter" value="29" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -374,7 +381,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="directory creations" />
     <MESSAGE value="haproxy setup (not tested)" />
     <MESSAGE value="moving index.php to pages and creating header in root" />
     <MESSAGE value="Dockerfiles for web1 and web2" />
@@ -399,7 +405,8 @@
     <MESSAGE value="web dockerfile now independent" />
     <MESSAGE value="Username and Password for db" />
     <MESSAGE value="Secrets in Kubernetes" />
-    <option name="LAST_COMMIT_MESSAGE" value="Secrets in Kubernetes" />
+    <MESSAGE value="Chabge db to redis, 80 to 5000" />
+    <option name="LAST_COMMIT_MESSAGE" value="Chabge db to redis, 80 to 5000" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand>
