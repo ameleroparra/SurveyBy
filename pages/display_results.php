@@ -3,6 +3,8 @@ echo '<meta http-equiv="refresh" content="5">'; //updates every 5s to show chang
 
 $redis = new Redis();
 $redis->connect('redis', 6379);
+$redisPassword = getenv('REDIS_PASSWORD');
+$redis->auth($redisPassword);
 
 if (!isset($_GET['survey_id'])) {
     echo "No survey ID provided.";

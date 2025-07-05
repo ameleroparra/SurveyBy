@@ -1,6 +1,8 @@
 <?php
 $redis = new Redis();
 $redis->connect('redis', 6379);
+$redisPassword = getenv('REDIS_PASSWORD');
+$redis->auth($redisPassword);
 
 // get survey id and its data
 $surveyId = $_GET['survey_id'];
