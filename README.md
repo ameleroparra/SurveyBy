@@ -64,7 +64,7 @@ Follow these steps to run the program using Kubernetes and Minikube:
      ```
      Start-Process notepad 'C:\Windows\System32\drivers\etc\hosts'
      ```
-   - Add the Minikube IP and your chosen hostname (test.sample will work fine).
+   - Add the Minikube IP and test.sample
 
 5. **Start Minikube tunnel**  
    ```
@@ -72,7 +72,7 @@ Follow these steps to run the program using Kubernetes and Minikube:
    ```
 
 6. **Access the application**  
-   Open your browser and go to the hostname you configured in the hosts file.
+   Open your browser and go to http://test.sample.
 
 ---
 
